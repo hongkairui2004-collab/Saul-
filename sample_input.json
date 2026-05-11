@@ -1,0 +1,30 @@
+{
+  "product_name": "高帮帆布鞋",
+  "category": "鞋服/女鞋",
+  "selling_points": ["高帮设计", "轻便透气", "防滑鞋底", "多色可选", "春夏百搭"],
+  "material": {
+    "name": "帆布面料",
+    "features": ["轻便", "透气", "耐磨", "日常好打理"]
+  },
+  "real_photo_analysis": {
+    "overall_style": "复古休闲风",
+    "colors": ["黑白", "绿色", "蓝色", "粉色"],
+    "fit": "高帮鞋型，鞋身轮廓偏修长",
+    "details": ["圆头鞋型", "高帮设计", "鞋带细节", "鞋底纹路清晰"],
+    "quality_observation": ["从实拍图看，整体轮廓比较规整", "鞋面纹理较清晰"],
+    "suitable_scenes": ["春夏日常穿搭", "通勤", "休闲出街"]
+  },
+  "channel_sales": [
+    {"platform": "淘宝", "sales": "1万+", "price_range": "89-159元", "keywords": ["百搭", "舒适", "轻便"]}
+  ],
+  "size_info": {
+    "size_range": "35-44码",
+    "size_advice": "尺码偏大，建议拍小一码；脚宽脚胖建议正常拍"
+  },
+  "after_sales": {
+    "delivery_time": "3-5天内发货",
+    "urgent_order": "不接急单",
+    "return_rule": "退换货请保留原包装，不影响二次销售",
+    "freight_rule": "非质量问题退换货需客户承担运费"
+  }
+}
